@@ -282,6 +282,8 @@ Through this project, I gained practical experience with:
 
 Shows the dual-router IPv6 topology connecting `LAN 1` (Stateless DHCPv6) and `LAN 2` (intended Stateful DHCPv6 via Relay Agent).
 
+![Network Topology](screenshots/topology.png)
+
 ### 2. DHCPv6 Verification & Connectivity Tests
 
 Demonstrates the available verification results, including:
@@ -292,7 +294,10 @@ Demonstrates the available verification results, including:
 - `show ipv6 route` to verify IPv6 routing information.
 - Successful R1-to-R2 connectivity test using IPv6 ping.
 
+![DHCPv6 Verification](screenshots/verification.png)
+
 **Note:** The screenshots document the configurations and tests actually performed. They do not represent successful end-to-end DHCPv6 Relay operation.
+
 ---
 
 ## Project Files
