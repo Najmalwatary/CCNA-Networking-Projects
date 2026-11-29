@@ -189,17 +189,25 @@ Successful connectivity tests confirmed communication between the three LAN netw
 
 Shows the complete IPv6 network topology, including the three LAN networks, routers, and shared WAN switch.
 
+![Network Topology](screenshots/topology.png)
+
 ### 2. SLAAC Configuration
 
 Demonstrates the automatic IPv6 configuration on end devices using IPv6 Auto Config.
+
+![SLAAC Configuration](screenshots/slaac-configuration.png)
 
 ### 3. IPv6 Address Verification
 
 Shows the IPv6 addresses automatically assigned to PCs in the three LAN networks.
 
+![IPv6 Address Verification](screenshots/ipv6-address-verification.png)
+
 ### 4. Connectivity Tests
 
 Demonstrates successful IPv6 connectivity between devices across different LAN networks.
+
+![Connectivity Tests](screenshots/connectivity-tests.png)
 
 ## Project Files
 
