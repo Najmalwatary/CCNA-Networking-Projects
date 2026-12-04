@@ -187,14 +187,31 @@ DAI was reported as Active on VLAN 1 across the switches. Legitimate connectivit
 
 ## Screenshots
 
-Screenshots will be added here to document the topology and the verification results.
+The following screenshots document the network topology and the configuration and verification of the three security technologies implemented in this project.
 
-| Screenshot | Description |
-|---|---|
-| Network Topology | Complete enterprise LAN topology |
-| DHCP Snooping | DHCP Snooping configuration and bindings |
-| Port Security | Secure MAC address table and port status |
-| Dynamic ARP Inspection | DAI operational status and trusted interfaces |
+### 1. Network Topology
+
+Complete enterprise LAN topology showing the core switch, three access switches, legitimate DHCP server, rogue DHCP server, and connected end devices.
+
+![Network Topology](screenshots/01-Network-Topology.png)
+
+### 2. DHCP Snooping
+
+DHCP Snooping verification showing trusted and untrusted interfaces, along with the DHCP binding table containing legitimate client assignments.
+
+![DHCP Snooping](screenshots/02-DHCP-Snooping.png)
+
+### 3. Port Security
+
+Port Security verification showing the configured security settings, maximum allowed MAC addresses, violation mode, and learned Sticky MAC addresses on tested access ports.
+
+![Port Security](screenshots/03-Port-Security.png)
+
+### 4. Dynamic ARP Inspection
+
+DAI verification showing its operational status on VLAN 1 and the trusted and untrusted interface configuration across the network.
+
+![Dynamic ARP Inspection](screenshots/04-Dynamic-ARP-Inspection.png)
 
 ## Key Learning Outcomes
 
