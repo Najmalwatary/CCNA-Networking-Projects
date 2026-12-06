@@ -76,20 +76,27 @@ The following tests were performed:
 
 ### 1. Network Topology
 
+![Network Topology](screenshots/01-network-topology.png)
+
 Shows the complete network design, including three interconnected switches, six PCs, and the redundant triangular topology.
 
 ### 2. Root Bridge Verification
+
+![Root Bridge Verification](screenshots/02-root-bridge.png)
 
 Shows the STP output confirming that SW1 is the Root Bridge for VLAN 10 and VLAN 20.
 
 ### 3. STP Blocking Port
 
+![STP Blocking Port](screenshots/03-stp-blocking-port.png)
+
 Shows the Alternate Port in the Blocking state, demonstrating how STP prevents Layer 2 switching loops.
 
 ### 4. STP Convergence After Link Failure
 
-Shows the updated STP topology after disconnecting a redundant link, including the recalculated Root Path Cost and the alternative path.
+![STP Convergence](screenshots/04-stp-convergence.png)
 
+Shows the updated STP topology after disconnecting a redundant link, including the recalculated Root Path Cost and the alternative path.
 ## Project Outcome
 
 Successfully designed and configured a redundant campus LAN using VLANs, trunking, and STP.
