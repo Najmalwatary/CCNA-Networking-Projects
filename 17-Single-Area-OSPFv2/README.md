@@ -19,6 +19,12 @@ The network consists of:
 - An ISP connection through BC-1.
 - An Internet Server connected to the ISP network.
 
+## Packet Tracer Project File
+
+The Packet Tracer activity file is included in this repository:
+
+[Download Single-Area OSPFv2 Configuration.pka](Single-Area%20OSPFv2%20Configuration.pka)
+
 ## Technologies & Concepts Implemented
 
 - Single-Area OSPFv2 (Area 0).
