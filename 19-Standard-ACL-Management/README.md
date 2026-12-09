@@ -125,7 +125,23 @@ The ACL was updated in place without deleting and recreating it.
 
 ## Screenshots
 
-Screenshots documenting the topology, ACL configurations, verification commands, and connectivity tests are available in the `screenshots/` directory.
+### 1. Network Topology
+![Network Topology](screenshots/01-network-topology.png)
+
+### 2. Numbered Standard ACL on R3
+![Numbered ACL on R3](screenshots/02-numbered-acl-r3.png)
+
+### 3. Named Standard ACL on R1
+![Named ACL on R1](screenshots/03-named-acl-r1.png)
+
+### 4. ACL Verification Tests
+![ACL Verification Tests](screenshots/04-acl-verification-tests.png)
+
+### 5. ACL Sequence Modification
+![ACL Sequence Modification](screenshots/05-sequence-modification.png)
+
+### 6. External Server Connectivity
+![External Server Connectivity](screenshots/06-internet-connectivity.png)
 
 ## Project File
 
