@@ -99,8 +99,11 @@ The router successfully recorded matching traffic against the configured permit 
 ### 4. ACL Verification and Match Counters
 ![ACL Verification](screenshots/04-acl-verification.png)
 
-### 5. Connectivity and Security Tests
-![Connectivity and Security Tests](screenshots/05-security-tests.png)
+### 5. SSH Security Tests
+![SSH Tests](screenshots/05-ssh-tests.png)
+
+### 6. HTTPS Security Tests — Blocked and Allowed
+![HTTPS Blocked and Allowed](screenshots/06-https-blocked-allowed.png)
 
 ## Conclusion
 
