@@ -62,11 +62,11 @@ The NAT translation table confirmed the static mapping:
 The project included connectivity tests before and after configuring Static NAT.
 
 **Before NAT:**
-- PC1 and L1 could not access the server using its private IP address from the outside network.
+- External devices could not access the server using its private IP address.
 - PC1 successfully pinged R1's public-facing interface.
 
 **After NAT:**
-- PC1 successfully reached the server using `64.100.50.1`.
+- PC1 successfully accessed the server using `64.100.50.1`.
 - L1 successfully accessed the server using its public IP address.
 - The server's web page displayed:
 
@@ -91,7 +91,7 @@ The project included connectivity tests before and after configuring Static NAT.
 - Static NAT provides a permanent one-to-one mapping between private and public IP addresses.
 - NAT Inside and NAT Outside must be configured on the correct router interfaces.
 - Static NAT allows external devices to access internal servers through public IP addresses.
-- NAT translations and statistics commands help verify the configuration.
+- NAT translation and statistics commands help verify the configuration.
 
 ---
 
