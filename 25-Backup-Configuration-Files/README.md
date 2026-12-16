@@ -84,7 +84,7 @@ Both files were successfully transferred to the TFTP server.
 
 ### 4. Configuration and IOS Backup
 
-![Configuration and IOS Backup](screenshots/04-tftp-backup-files.png)
+![Configuration and IOS Backup](screenshots/4-tftp-backup-files.png)
 
 ## Verification Results
 
